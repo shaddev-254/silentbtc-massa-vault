@@ -38,40 +38,33 @@ All colors MUST be HSL.
     --ring: 25 95% 53%;
 
     /* Custom vault colors */
-    --vault-primary: 25 95% 53%; /* Bitcoin Orange */
-    --vault-secondary: 235 46% 20%; /* Deep Blue */
-    --vault-accent: 280 60% 50%; /* Purple for ZK */
-    --vault-success: 142 71% 45%; /* Green */
-    --vault-warning: 38 92% 50%; /* Amber */
-    
+    --vault-primary: 25 95% 53%;
+    --vault-secondary: 235 46% 20%;
+    --vault-accent: 280 60% 50%;
+    --vault-success: 142 71% 45%;
+    --vault-warning: 38 92% 50%;
+
     /* Gradients */
     --gradient-primary: linear-gradient(135deg, hsl(var(--vault-primary)), hsl(var(--vault-accent)));
     --gradient-dark: linear-gradient(135deg, hsl(var(--background)), hsl(var(--vault-secondary)));
     --gradient-card: linear-gradient(135deg, hsl(var(--card)) 0%, hsl(var(--accent)) 100%);
-    
+
     /* Shadows */
     --shadow-vault: 0 10px 30px -10px hsl(var(--vault-primary) / 0.3);
     --shadow-glow: 0 0 40px hsl(var(--vault-primary) / 0.2);
-    
+
     /* Animations */
     --transition-vault: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 
     --radius: 0.5rem;
 
     --sidebar-background: 0 0% 98%;
-
     --sidebar-foreground: 240 5.3% 26.1%;
-
     --sidebar-primary: 240 5.9% 10%;
-
     --sidebar-primary-foreground: 0 0% 98%;
-
     --sidebar-accent: 240 4.8% 95.9%;
-
     --sidebar-accent-foreground: 240 5.9% 10%;
-
     --sidebar-border: 220 13% 91%;
-
     --sidebar-ring: 217.2 91.2% 59.8%;
   }
 
@@ -103,6 +96,7 @@ All colors MUST be HSL.
     --border: 217.2 32.6% 17.5%;
     --input: 217.2 32.6% 17.5%;
     --ring: 212.7 26.8% 83.9%;
+
     --sidebar-background: 240 5.9% 10%;
     --sidebar-foreground: 240 4.8% 95.9%;
     --sidebar-primary: 224.3 76.3% 48%;
@@ -112,14 +106,16 @@ All colors MUST be HSL.
     --sidebar-border: 240 3.7% 15.9%;
     --sidebar-ring: 217.2 91.2% 59.8%;
   }
-}
 
-@layer base {
   * {
     @apply border-border;
   }
 
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground font-sans;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading;
   }
 }

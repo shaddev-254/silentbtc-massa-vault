@@ -1,14 +1,12 @@
 # SilentBTC Vault
 
-**The world's first autonomous Bitcoin savings vault with zero-knowledge privacy on Massa blockchain.**
-
 SilentBTC Vault combines the security of Bitcoin with the privacy of zero-knowledge proofs and the automation of Massa's Autonomous Smart Contracts (ASCs). Deposit Bitcoin, earn yield, and withdraw completely anonymously.
 
 ## 🌟 Features
 
-- **🔒 Autonomous Smart Contracts**: Self-executing contracts that run forever without human intervention
-- **👻 Zero-Knowledge Privacy**: Withdraw funds completely anonymously using cryptographic proofs
-- **₿ Native Bitcoin**: No wrapped tokens - real Bitcoin with smart contract automation
+- **🔒 Autonomous Smart Contracts**: Self-executing contracts that run without human intervention
+- **👻 Zero-Knowledge Privacy**: Withdraw funds anonymously using cryptographic proofs
+- **₿ Native Bitcoin**: No wrapped tokens—real Bitcoin with smart contract automation
 - **⏰ Time-Locked Security**: Enhanced security through programmable time delays
 - **📈 Automated Yield**: Earn passive income through autonomous yield distribution
 - **🌐 DeWeb Integration**: Decentralized storage for proof data and web hosting
@@ -36,8 +34,8 @@ silentbtc-vault/
 ├── contracts/
 │   └── SilentBTCVault.ts        # Autonomous Smart Contract
 └── scripts/
-    ├── deploy.ts                # Deployment script
-    └── setup.ts                 # Initial setup script
+  ├── deploy.ts                # Deployment script
+  └── setup.ts                 # Initial setup script
 ```
 
 ## 🚀 Quick Start
@@ -107,7 +105,7 @@ npm run deploy:mainnet
 - Receive Bitcoin anonymously
 
 ### 4. **Autonomous Operations**
-- Smart contract runs forever using ASCs
+- Smart contract runs using ASCs
 - Daily yield distribution
 - Automatic withdrawal processing
 - No human intervention required
@@ -121,7 +119,7 @@ npm run deploy:mainnet
 
 ## 🎨 Design System
 
-The application uses a sophisticated design system with:
+The application uses a design system with:
 - **Bitcoin Orange** (#F7941D) for primary actions
 - **Deep Blue** gradients for backgrounds
 - **Purple accents** for zero-knowledge features
@@ -183,11 +181,11 @@ getUserAvailableBalance(user: Address): string
 
 ## 🤝 Contributing
 
-We welcome contributions! Please see our contributing guidelines and code of conduct.
+Contributions are welcome. Please see the contributing guidelines and code of conduct.
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+This project is licensed under the MIT License—see the LICENSE file for details.
 
 ## ⚠️ Disclaimer
 
@@ -201,4 +199,4 @@ This is experimental software. Use at your own risk. Always verify smart contrac
 
 ---
 
-Built with ❤️ on Massa blockchain for a more private and autonomous future.
+Built on Massa blockchain for a more private and autonomous future.
